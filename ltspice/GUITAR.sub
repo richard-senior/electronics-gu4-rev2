@@ -1,0 +1,10 @@
+* a guitar pickup with the guitar playing an open A string
+*              OUT
+*              | GND
+*              | |
+.SUBCKT GUITAR 1 2
+VG1 3 2 SIN(0 0.7 100)
+C1  1 2 120P
+R1  4 3 10K
+L1  1 4 2.5H
+.ENDS GUITAR
