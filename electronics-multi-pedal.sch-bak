@@ -2423,7 +2423,7 @@ U 1 1 5FD62F70
 P 12450 1500
 F 0 "D?" V 12404 1579 50  0000 L CNN
 F 1 "1N4148" V 12495 1579 50  0000 L CNN
-F 2 "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal" H 12450 1325 50  0001 C CNN
+F 2 "Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp" H 12450 1325 50  0001 C CNN
 F 3 "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf" H 12450 1500 50  0001 C CNN
 	1    12450 1500
 	0    1    1    0   
