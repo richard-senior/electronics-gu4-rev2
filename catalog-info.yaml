@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: GU4
+  description: |
+    All the design assets for the GU4 switchable quad boost project
+  links:
+    - title: Website
+      url: https://github.com/richard-senior/electronics-multi-pedal-whole/
+  annotations:
+    github.com/project-slug: richard-senior/electronics-multi-pedal-whole/
+    backstage.io/techdocs-ref: dir:.
+    lighthouse.com/website-url: https://github.com/richard-senior/electronics-multi-pedal-whole/
+spec:
+  type: library
+  owner: CNCF
+  lifecycle: experimental
